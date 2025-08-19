@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+pydantic
+google-auth
+google-auth-oauthlib
+google-auth-httplib2
+python-multipart
+
+gpt-actions-469015
+actions-service@gpt-actions-469015.iam.gserviceaccount.com
+
+sanguine-healer-469015-d6
+drive-json-service@sanguine-healer-469015-d6.iam.gserviceaccount.com
